@@ -1,0 +1,1460 @@
+[
+  {
+    "date": "2026-05-03",
+    "payment_mode": "Uber Wallet",
+    "category": "Cab",
+    "details": "Cab",
+    "amount": 213.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-03",
+    "payment_mode": "Kotak",
+    "category": "Cab",
+    "details": "Cab",
+    "amount": 107.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-03",
+    "payment_mode": "Kotak",
+    "category": "Cab",
+    "details": "Cab",
+    "amount": 20.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-03",
+    "payment_mode": "HDFC Neu",
+    "category": "Food",
+    "details": "Food",
+    "amount": 336.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-03",
+    "payment_mode": "Amazon Wallet",
+    "category": "Food",
+    "details": "Food",
+    "amount": 336.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-03",
+    "payment_mode": "HDFC Neu",
+    "category": "Food",
+    "details": "Food",
+    "amount": 54.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-03",
+    "payment_mode": "Kotak",
+    "category": "Personal - Medical",
+    "details": "Doctor Iti",
+    "amount": 600.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-03",
+    "payment_mode": "Amazon Wallet",
+    "category": "Personal - Recharge",
+    "details": "Recharge",
+    "amount": 666.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-03",
+    "payment_mode": "Kotak",
+    "category": "Personal - Expense",
+    "details": "Shopping Carton",
+    "amount": 120.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-04",
+    "payment_mode": "Kotak",
+    "category": "Loan N",
+    "details": "Nimesh",
+    "amount": 50000.0,
+    "notes": "",
+    "expense_type": "N"
+  },
+  {
+    "date": "2026-05-04",
+    "payment_mode": "Kotak",
+    "category": "Loan N",
+    "details": "Nimesh",
+    "amount": 40000.0,
+    "notes": "",
+    "expense_type": "N"
+  },
+  {
+    "date": "2026-05-04",
+    "payment_mode": "Kotak",
+    "category": "Self",
+    "details": "To Balance Cab Amount",
+    "amount": 224.0,
+    "notes": "",
+    "expense_type": "Self"
+  },
+  {
+    "date": "2026-05-04",
+    "payment_mode": "HDFC",
+    "category": "Cab",
+    "details": "Cab",
+    "amount": 224.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-04",
+    "payment_mode": "Uber Wallet",
+    "category": "Cab",
+    "details": "Cab",
+    "amount": 150.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-04",
+    "payment_mode": "Amazon Wallet",
+    "category": "Food",
+    "details": "Food",
+    "amount": 447.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-04",
+    "payment_mode": "Amazon Wallet",
+    "category": "Food",
+    "details": "Food",
+    "amount": 431.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-04",
+    "payment_mode": "HDFC",
+    "category": "Self",
+    "details": "To Balance Cab Amount",
+    "amount": -224.0,
+    "notes": "Self",
+    "expense_type": "Self"
+  },
+  {
+    "date": "2026-05-04",
+    "payment_mode": "AK Repayment",
+    "category": "Loan N",
+    "details": "From Ajay",
+    "amount": 11706.0,
+    "notes": "",
+    "expense_type": "N"
+  },
+  {
+    "date": "2026-05-05",
+    "payment_mode": "Kotak",
+    "category": "Cab",
+    "details": "To ZS",
+    "amount": 285.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-05",
+    "payment_mode": "Kotak",
+    "category": "Cab",
+    "details": "To ZS",
+    "amount": 212.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-05",
+    "payment_mode": "Uber Wallet",
+    "category": "Cab",
+    "details": "To Osm",
+    "amount": 104.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-05",
+    "payment_mode": "Zomato Wallet",
+    "category": "Food",
+    "details": "Food",
+    "amount": 381.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-05",
+    "payment_mode": "Kotak",
+    "category": "Personal - Travel",
+    "details": "Osm",
+    "amount": 1400.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-06",
+    "payment_mode": "Uber Wallet",
+    "category": "Cab",
+    "details": "Airport to Home",
+    "amount": 566.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-06",
+    "payment_mode": "HDFC Neu",
+    "category": "N Wifi",
+    "details": "Wifi May (Nimesh)",
+    "amount": 825.0,
+    "notes": "",
+    "expense_type": "N"
+  },
+  {
+    "date": "2026-05-06",
+    "payment_mode": "HDFC Neu",
+    "category": "Cab",
+    "details": "To AK",
+    "amount": 97.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-06",
+    "payment_mode": "HDFC",
+    "category": "Office Reimbursement",
+    "details": "Cab reimbursement (driver)",
+    "amount": -500.0,
+    "notes": "Credit - Reimbursement",
+    "expense_type": "Bonus"
+  },
+  {
+    "date": "2026-05-06",
+    "payment_mode": "HDFC Inf",
+    "category": "Food",
+    "details": "Nilofer",
+    "amount": 200.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-06",
+    "payment_mode": "Zepto Wallet",
+    "category": "Personal - Expense",
+    "details": "Zepto Weighing Scale",
+    "amount": 149.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-06",
+    "payment_mode": "HDFC Neu",
+    "category": "Personal - Travel",
+    "details": "Stay & Food (Osm)",
+    "amount": 1085.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-06",
+    "payment_mode": "Kotak",
+    "category": "Wifi",
+    "details": "Wifi May-Jul (Kaushik)",
+    "amount": 2474.0,
+    "notes": "",
+    "expense_type": "Pre-considered"
+  },
+  {
+    "date": "2026-05-07",
+    "payment_mode": "Kotak",
+    "category": "Cab",
+    "details": "Cab",
+    "amount": 290.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-07",
+    "payment_mode": "Kotak",
+    "category": "Investment",
+    "details": "SIP",
+    "amount": 57056.0,
+    "notes": "",
+    "expense_type": "Pre-considered"
+  },
+  {
+    "date": "2026-05-08",
+    "payment_mode": "HDFC Inf",
+    "category": "Loan Chirag",
+    "details": "Croma GC",
+    "amount": 20000.0,
+    "notes": "Reward: -2660; refund due: \u20b917,340",
+    "expense_type": "Loan Investment"
+  },
+  {
+    "date": "2026-05-08",
+    "payment_mode": "Amazon Wallet",
+    "category": "Electricity",
+    "details": "Electricity",
+    "amount": 1539.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-08",
+    "payment_mode": "HDFC Neu",
+    "category": "Food",
+    "details": "Varalakshmi",
+    "amount": 250.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-08",
+    "payment_mode": "Kotak",
+    "category": "Personal - Expense",
+    "details": "To Kolkata",
+    "amount": 2000.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-08",
+    "payment_mode": "Kotak",
+    "category": "Servant",
+    "details": "Shankar advance",
+    "amount": 6000.0,
+    "notes": "Check - Advance",
+    "expense_type": "Pre-considered"
+  },
+  {
+    "date": "2026-05-09",
+    "payment_mode": "Uber Wallet",
+    "category": "N Cab",
+    "details": "Nimesh cab",
+    "amount": 256.0,
+    "notes": "",
+    "expense_type": "N"
+  },
+  {
+    "date": "2026-05-09",
+    "payment_mode": "ICICI CC",
+    "category": "N Shopping",
+    "details": "Amazon - Iti (Nimesh)",
+    "amount": 3112.0,
+    "notes": "",
+    "expense_type": "N"
+  },
+  {
+    "date": "2026-05-09",
+    "payment_mode": "Kotak",
+    "category": "Cab",
+    "details": "Sride for 7-May",
+    "amount": 100.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-09",
+    "payment_mode": "HDFC Mil",
+    "category": "N Grocery",
+    "details": "Nimesh Grocery - Zepto",
+    "amount": 316.0,
+    "notes": "",
+    "expense_type": "N"
+  },
+  {
+    "date": "2026-05-09",
+    "payment_mode": "Amazon Wallet",
+    "category": "N Entertainment",
+    "details": "Nimesh Movie - District",
+    "amount": 192.0,
+    "notes": "",
+    "expense_type": "N"
+  },
+  {
+    "date": "2026-05-09",
+    "payment_mode": "HDFC Inf",
+    "category": "Loan Chirag",
+    "details": "Manyavar GC",
+    "amount": 2500.0,
+    "notes": "Reward ~332; refund due: \u20b92167",
+    "expense_type": "Loan Investment"
+  },
+  {
+    "date": "2026-05-09",
+    "payment_mode": "Amazon Wallet",
+    "category": "Personal - Expense",
+    "details": "Movie - District",
+    "amount": 117.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-09",
+    "payment_mode": "Kotak",
+    "category": "Loan Shourya",
+    "details": "Shourya",
+    "amount": 1200.0,
+    "notes": "",
+    "expense_type": "Loan Investment"
+  },
+  {
+    "date": "2026-05-09",
+    "payment_mode": "Chirag Repayment",
+    "category": "Personal - Expense",
+    "details": "Movie BMS",
+    "amount": 76.0,
+    "notes": "Chirag Repayment",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-09",
+    "payment_mode": "Zepto Wallet",
+    "category": "Grocery",
+    "details": "Grocery",
+    "amount": 1108.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-09",
+    "payment_mode": "Amazon Wallet",
+    "category": "Grocery",
+    "details": "Blinkit",
+    "amount": 232.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-09",
+    "payment_mode": "Zepto Wallet",
+    "category": "Grocery",
+    "details": "Grocery",
+    "amount": 154.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-09",
+    "payment_mode": "HDFC Mil",
+    "category": "Grocery",
+    "details": "Zepto",
+    "amount": 32.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-09",
+    "payment_mode": "Chirag Repayment",
+    "category": "Personal - Expense",
+    "details": "Laundry Delhi (Shwet)",
+    "amount": 1630.0,
+    "notes": "Chirag Repayment",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-09",
+    "payment_mode": "Chirag Repayment",
+    "category": "Personal - Travel",
+    "details": "Petrol 30 April (Shwet)",
+    "amount": 2000.0,
+    "notes": "Chirag Repayment",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-09",
+    "payment_mode": "Chirag Repayment",
+    "category": "Servant",
+    "details": "Shankar loan advance",
+    "amount": 3000.0,
+    "notes": "Chirag Repayment",
+    "expense_type": "Pre-considered"
+  },
+  {
+    "date": "2026-05-10",
+    "payment_mode": "ICICI CC",
+    "category": "N Shopping",
+    "details": "Amazon (Nimesh)",
+    "amount": 3530.5,
+    "notes": "",
+    "expense_type": "N"
+  },
+  {
+    "date": "2026-05-10",
+    "payment_mode": "Kotak",
+    "category": "Cab",
+    "details": "Kitchen cab",
+    "amount": 10.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-10",
+    "payment_mode": "Amazon Wallet",
+    "category": "N Gift",
+    "details": "Nimesh Radhika Gift SPA - UC",
+    "amount": 578.0,
+    "notes": "",
+    "expense_type": "N"
+  },
+  {
+    "date": "2026-05-10",
+    "payment_mode": "Amazon Wallet",
+    "category": "Personal - Expense",
+    "details": "Mom Gift SPA - UC",
+    "amount": 1228.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-10",
+    "payment_mode": "Amazon Wallet",
+    "category": "Personal - Expense",
+    "details": "Maa Gift SPA - UC",
+    "amount": 554.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-10",
+    "payment_mode": "ICICI CC",
+    "category": "N Shopping",
+    "details": "Nimesh Shopping (refund)",
+    "amount": -1606.58,
+    "notes": "Credit - Refund",
+    "expense_type": "N"
+  },
+  {
+    "date": "2026-05-10",
+    "payment_mode": "Amazon Wallet",
+    "category": "N Gift",
+    "details": "Nimesh Maa Gift SPA - UC",
+    "amount": 554.0,
+    "notes": "",
+    "expense_type": "N"
+  },
+  {
+    "date": "2026-05-10",
+    "payment_mode": "Kotak",
+    "category": "Investment",
+    "details": "SIP",
+    "amount": 13000.0,
+    "notes": "",
+    "expense_type": "Pre-considered"
+  },
+  {
+    "date": "2026-05-11",
+    "payment_mode": "Kotak",
+    "category": "Cab",
+    "details": "Cab",
+    "amount": 371.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-11",
+    "payment_mode": "Kotak",
+    "category": "Cab",
+    "details": "Cab",
+    "amount": 345.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-11",
+    "payment_mode": "Zomato Wallet",
+    "category": "Office Food",
+    "details": "Burma with Ridhima G",
+    "amount": 1171.0,
+    "notes": "Extra - Office",
+    "expense_type": "Bonus"
+  },
+  {
+    "date": "2026-05-11",
+    "payment_mode": "HDFC Mil",
+    "category": "Office Food",
+    "details": "Burma with Ridhima G",
+    "amount": 928.0,
+    "notes": "Extra - Office",
+    "expense_type": "Bonus"
+  },
+  {
+    "date": "2026-05-11",
+    "payment_mode": "HDFC Neu",
+    "category": "Office Food",
+    "details": "Chillis with Ridhima G",
+    "amount": 719.0,
+    "notes": "Extra - Office",
+    "expense_type": "Bonus"
+  },
+  {
+    "date": "2026-05-12",
+    "payment_mode": "Amazon Wallet",
+    "category": "Cab",
+    "details": "Sride",
+    "amount": 100.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-12",
+    "payment_mode": "Kotak",
+    "category": "Cab",
+    "details": "Sride UPI",
+    "amount": 100.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-12",
+    "payment_mode": "Kotak",
+    "category": "Cab",
+    "details": "Cab",
+    "amount": 10.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-12",
+    "payment_mode": "Kotak",
+    "category": "Office Reimbursement",
+    "details": "Office Reimbursement",
+    "amount": -51886.18,
+    "notes": "Credit - Reimbursement",
+    "expense_type": "Bonus"
+  },
+  {
+    "date": "2026-05-12",
+    "payment_mode": "Chirag Repayment",
+    "category": "Grocery",
+    "details": "Milk April",
+    "amount": 4400.0,
+    "notes": "Chirag Repayment",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-12",
+    "payment_mode": "Kotak",
+    "category": "N Cab",
+    "details": "Nimesh Cab UPI",
+    "amount": 130.0,
+    "notes": "",
+    "expense_type": "N"
+  },
+  {
+    "date": "2026-05-13",
+    "payment_mode": "HDFC Neu",
+    "category": "Cab",
+    "details": "Rapido",
+    "amount": 389.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-13",
+    "payment_mode": "HDFC",
+    "category": "Loan Shourya",
+    "details": "Shourya loan repayment",
+    "amount": -1200.0,
+    "notes": "Credit - Repayment Shourya",
+    "expense_type": "Loan Investment"
+  },
+  {
+    "date": "2026-05-13",
+    "payment_mode": "HDFC Neu",
+    "category": "Cab",
+    "details": "Sride",
+    "amount": 97.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-13",
+    "payment_mode": "HDFC Inf",
+    "category": "Self",
+    "details": "Buy GC Swiggy - Payzapp",
+    "amount": 7000.0,
+    "notes": "",
+    "expense_type": "Self"
+  },
+  {
+    "date": "2026-05-13",
+    "payment_mode": "Kotak",
+    "category": "Office Reimbursement",
+    "details": "Airline Refund",
+    "amount": -5000.0,
+    "notes": "Credit - Reimbursement",
+    "expense_type": "Bonus"
+  },
+  {
+    "date": "2026-05-13",
+    "payment_mode": "HDFC Inf",
+    "category": "Self",
+    "details": "Buy GC Zomato - Payzapp",
+    "amount": 5000.0,
+    "notes": "",
+    "expense_type": "Self"
+  },
+  {
+    "date": "2026-05-13",
+    "payment_mode": "HDFC Mil",
+    "category": "N Food",
+    "details": "Dinner Nimesh",
+    "amount": 1189.0,
+    "notes": "",
+    "expense_type": "N"
+  },
+  {
+    "date": "2026-05-13",
+    "payment_mode": "ICICI CC",
+    "category": "N Shopping",
+    "details": "Nimesh Shopping (refund)",
+    "amount": -1434.46,
+    "notes": "Credit - Refund",
+    "expense_type": "N"
+  },
+  {
+    "date": "2026-05-13",
+    "payment_mode": "HDFC Neu",
+    "category": "Personal - Expense",
+    "details": "Salon",
+    "amount": 158.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-13",
+    "payment_mode": "Zomato Wallet",
+    "category": "N Food",
+    "details": "Dinner Nimesh",
+    "amount": 5000.0,
+    "notes": "",
+    "expense_type": "N"
+  },
+  {
+    "date": "2026-05-13",
+    "payment_mode": "Swiggy Wallet",
+    "category": "Self",
+    "details": "Swiggy Wallet top-up",
+    "amount": -7000.0,
+    "notes": "",
+    "expense_type": "Self"
+  },
+  {
+    "date": "2026-05-13",
+    "payment_mode": "Zomato Wallet",
+    "category": "Self",
+    "details": "Zomato Wallet top-up",
+    "amount": -5000.0,
+    "notes": "",
+    "expense_type": "Self"
+  },
+  {
+    "date": "2026-05-14",
+    "payment_mode": "HDFC Neu",
+    "category": "Cab",
+    "details": "Rapido",
+    "amount": 454.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-14",
+    "payment_mode": "Uber Wallet",
+    "category": "Cab",
+    "details": "Uber",
+    "amount": 351.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-14",
+    "payment_mode": "Amazon Wallet",
+    "category": "Electricity",
+    "details": "Electricity",
+    "amount": 513.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-15",
+    "payment_mode": "HDFC",
+    "category": "Loan Chirag",
+    "details": "Chirag loan repayment",
+    "amount": -8490.0,
+    "notes": "Credit - Repayment Chirag",
+    "expense_type": "Loan Investment"
+  },
+  {
+    "date": "2026-05-15",
+    "payment_mode": "HDFC Inf",
+    "category": "SD Med",
+    "details": "PharmEasy - Maa Meds",
+    "amount": 1481.64,
+    "notes": "",
+    "expense_type": "SD"
+  },
+  {
+    "date": "2026-05-15",
+    "payment_mode": "Amex",
+    "category": "Grocery",
+    "details": "Blinkit",
+    "amount": 2012.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-15",
+    "payment_mode": "ICICI CC",
+    "category": "N Shopping",
+    "details": "Nimesh Shopping (refund)",
+    "amount": -437.15,
+    "notes": "Credit - Refund",
+    "expense_type": "N"
+  },
+  {
+    "date": "2026-05-15",
+    "payment_mode": "HDFC Mil",
+    "category": "Personal - Travel",
+    "details": "Iti Flight - Indigo",
+    "amount": 4138.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-16",
+    "payment_mode": "HDFC",
+    "category": "Loan Chirag",
+    "details": "Loan recovery from Chirag",
+    "amount": -10000.0,
+    "notes": "Credit - Repayment Chirag",
+    "expense_type": "Loan Investment"
+  },
+  {
+    "date": "2026-05-16",
+    "payment_mode": "HDFC",
+    "category": "SD Shopping",
+    "details": "Shopping Maa Dadu",
+    "amount": 550.0,
+    "notes": "",
+    "expense_type": "SD"
+  },
+  {
+    "date": "2026-05-16",
+    "payment_mode": "HDFC",
+    "category": "SD Shopping",
+    "details": "Shopping Maa Dadu",
+    "amount": 400.0,
+    "notes": "",
+    "expense_type": "SD"
+  },
+  {
+    "date": "2026-05-16",
+    "payment_mode": "HDFC",
+    "category": "SD Shopping",
+    "details": "Shopping Maa Dadu",
+    "amount": 500.0,
+    "notes": "",
+    "expense_type": "SD"
+  },
+  {
+    "date": "2026-05-16",
+    "payment_mode": "HDFC Inf",
+    "category": "Loan Chirag",
+    "details": "EMI Gyftr - Loan Chirag",
+    "amount": 11500.0,
+    "notes": "Reward: -1500; refund due: \u20b910,000",
+    "expense_type": "Loan Investment"
+  },
+  {
+    "date": "2026-05-17",
+    "payment_mode": "HDFC",
+    "category": "Cab",
+    "details": "Rapido (Mall to Home)",
+    "amount": 409.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-17",
+    "payment_mode": "Kotak",
+    "category": "Bank Charges",
+    "details": "Cashback",
+    "amount": -10.0,
+    "notes": "Credit - Cashback",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-17",
+    "payment_mode": "HDFC Inf",
+    "category": "Food",
+    "details": "Alpahar Tiffins",
+    "amount": 570.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-17",
+    "payment_mode": "HDFC Inf",
+    "category": "Food",
+    "details": "Cream Stone Sarath City",
+    "amount": 523.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-17",
+    "payment_mode": "HDFC Inf",
+    "category": "Food",
+    "details": "Day to Day",
+    "amount": 521.85,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-17",
+    "payment_mode": "HDFC Inf",
+    "category": "Food",
+    "details": "Wow Momo",
+    "amount": 382.2,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-17",
+    "payment_mode": "HDFC Inf",
+    "category": "Food",
+    "details": "Skyrocket Beverages",
+    "amount": 260.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-17",
+    "payment_mode": "HDFC Inf",
+    "category": "Food",
+    "details": "Hamleys",
+    "amount": 150.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-17",
+    "payment_mode": "HDFC Inf",
+    "category": "Food",
+    "details": "Day to Day",
+    "amount": 135.44,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-17",
+    "payment_mode": "HDFC Inf",
+    "category": "Food",
+    "details": "Cream Stone Sarath City",
+    "amount": 74.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-17",
+    "payment_mode": "HDFC Inf",
+    "category": "Food",
+    "details": "Invita Ventures",
+    "amount": 30.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-17",
+    "payment_mode": "Kotak",
+    "category": "AK Loan",
+    "details": "Ajay",
+    "amount": 321.0,
+    "notes": "",
+    "expense_type": "Loan Investment"
+  },
+  {
+    "date": "2026-05-17",
+    "payment_mode": "Kotak",
+    "category": "AK Loan",
+    "details": "Abhishek",
+    "amount": 321.0,
+    "notes": "",
+    "expense_type": "Loan Investment"
+  },
+  {
+    "date": "2026-05-17",
+    "payment_mode": "Kotak",
+    "category": "AK Loan",
+    "details": "Batra",
+    "amount": 321.0,
+    "notes": "",
+    "expense_type": "Loan Investment"
+  },
+  {
+    "date": "2026-05-17",
+    "payment_mode": "HDFC",
+    "category": "Bank Charges",
+    "details": "Test",
+    "amount": 1.0,
+    "notes": "Withdrawal",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-17",
+    "payment_mode": "HDFC",
+    "category": "Bank Charges",
+    "details": "Test",
+    "amount": -1.0,
+    "notes": "Credit - Refund",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-17",
+    "payment_mode": "HDFC",
+    "category": "Bank Charges",
+    "details": "Test",
+    "amount": -1.0,
+    "notes": "Credit - Refund",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-18",
+    "payment_mode": "ICICI CC",
+    "category": "Cab",
+    "details": "Cab",
+    "amount": 62.61,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-18",
+    "payment_mode": "Amazon Wallet",
+    "category": "Cab",
+    "details": "Sride",
+    "amount": 34.24,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-18",
+    "payment_mode": "HDFC Neu",
+    "category": "Food",
+    "details": "Food",
+    "amount": 20.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-18",
+    "payment_mode": "HDFC Inf",
+    "category": "SD Med",
+    "details": "Citizens Hospital - Maa Meds",
+    "amount": 505.33,
+    "notes": "",
+    "expense_type": "SD"
+  },
+  {
+    "date": "2026-05-19",
+    "payment_mode": "HDFC",
+    "category": "Cab",
+    "details": "Cab",
+    "amount": 130.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-19",
+    "payment_mode": "HDFC",
+    "category": "Loan D",
+    "details": "Dev loan recovered",
+    "amount": -15490.0,
+    "notes": "Credit Old - Loan",
+    "expense_type": "Loan Investment"
+  },
+  {
+    "date": "2026-05-19",
+    "payment_mode": "HDFC Inf",
+    "category": "Office Food",
+    "details": "Babylon with Mohit",
+    "amount": 5977.0,
+    "notes": "Extra - Office",
+    "expense_type": "Bonus"
+  },
+  {
+    "date": "2026-05-19",
+    "payment_mode": "HDFC Mil",
+    "category": "Office Food",
+    "details": "Zomato - with Ridhima",
+    "amount": 1842.0,
+    "notes": "Extra - Office",
+    "expense_type": "Bonus"
+  },
+  {
+    "date": "2026-05-19",
+    "payment_mode": "HDFC Mil",
+    "category": "Food",
+    "details": "Zomato (refund req raised)",
+    "amount": 1367.0,
+    "notes": "Refund Requested",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-20",
+    "payment_mode": "HDFC",
+    "category": "Cab",
+    "details": "Cab",
+    "amount": 500.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-20",
+    "payment_mode": "HDFC",
+    "category": "Cab",
+    "details": "Cab",
+    "amount": 371.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-20",
+    "payment_mode": "HDFC",
+    "category": "Electricity",
+    "details": "Electricity",
+    "amount": 1000.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-20",
+    "payment_mode": "HDFC",
+    "category": "Office Reimbursement",
+    "details": "Cab Sride Reimbursement",
+    "amount": -186.0,
+    "notes": "Credit - Reimbursement",
+    "expense_type": "Bonus"
+  },
+  {
+    "date": "2026-05-20",
+    "payment_mode": "HDFC Neu",
+    "category": "Food",
+    "details": "Food",
+    "amount": 28.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-20",
+    "payment_mode": "HDFC Neu",
+    "category": "Personal - Subscription",
+    "details": "Gamma Subscription",
+    "amount": 1300.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-20",
+    "payment_mode": "HDFC",
+    "category": "Cab",
+    "details": "Cab",
+    "amount": 203.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-20",
+    "payment_mode": "HDFC",
+    "category": "Bank Charges",
+    "details": "Test",
+    "amount": 1.0,
+    "notes": "Withdrawal",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-20",
+    "payment_mode": "HDFC Neu",
+    "category": "Office Food",
+    "details": "Office Workshop Food",
+    "amount": 2860.0,
+    "notes": "",
+    "expense_type": "Bonus"
+  },
+  {
+    "date": "2026-05-20",
+    "payment_mode": "HDFC",
+    "category": "Bank Charges",
+    "details": "Test",
+    "amount": -1.0,
+    "notes": "Credit - Refund",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-20",
+    "payment_mode": "HDFC Inf",
+    "category": "Loan N",
+    "details": "HDFC Inf Bill - Loan from Nimesh",
+    "amount": -56930.46,
+    "notes": "Bill cycle offset - Nimesh pays",
+    "expense_type": "N"
+  },
+  {
+    "date": "2026-05-21",
+    "payment_mode": "HDFC Neu",
+    "category": "Cab",
+    "details": "Cab",
+    "amount": 83.11,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-21",
+    "payment_mode": "HDFC Neu",
+    "category": "Cab",
+    "details": "Cab",
+    "amount": 80.1,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-21",
+    "payment_mode": "Kotak",
+    "category": "G Medical",
+    "details": "Kavita Diet",
+    "amount": 1500.0,
+    "notes": "",
+    "expense_type": "G"
+  },
+  {
+    "date": "2026-05-22",
+    "payment_mode": "Swiggy Wallet",
+    "category": "Grocery",
+    "details": "Milk",
+    "amount": 226.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-22",
+    "payment_mode": "Kotak",
+    "category": "G Shopping",
+    "details": "Kavita Shopping",
+    "amount": 73.0,
+    "notes": "",
+    "expense_type": "G"
+  },
+  {
+    "date": "2026-05-22",
+    "payment_mode": "AK Repayment",
+    "category": "SD Phys",
+    "details": "Maa Physio from Ajay",
+    "amount": 8250.0,
+    "notes": "",
+    "expense_type": "SD"
+  },
+  {
+    "date": "2026-05-22",
+    "payment_mode": "G Repayment",
+    "category": "Grocery",
+    "details": "Grocery 3-May to 23-May",
+    "amount": 9295.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-22",
+    "payment_mode": "G Repayment",
+    "category": "G Medical",
+    "details": "Kavita Diet",
+    "amount": -1500.0,
+    "notes": "Loan adjustment",
+    "expense_type": "G"
+  },
+  {
+    "date": "2026-05-22",
+    "payment_mode": "G Repayment",
+    "category": "G Shopping",
+    "details": "Kavita Shopping",
+    "amount": -73.0,
+    "notes": "Loan adjustment",
+    "expense_type": "G"
+  },
+  {
+    "date": "2026-05-23",
+    "payment_mode": "HDFC Inf",
+    "category": "Food",
+    "details": "California Burrito",
+    "amount": 120.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-23",
+    "payment_mode": "HDFC Inf",
+    "category": "SD Med",
+    "details": "Maa Medicine Offline",
+    "amount": 403.0,
+    "notes": "",
+    "expense_type": "SD"
+  },
+  {
+    "date": "2026-05-23",
+    "payment_mode": "HDFC Inf",
+    "category": "SD Med",
+    "details": "Maa Medicine Offline",
+    "amount": 947.0,
+    "notes": "",
+    "expense_type": "SD"
+  },
+  {
+    "date": "2026-05-23",
+    "payment_mode": "HDFC Inf",
+    "category": "Self",
+    "details": "Amazon GC",
+    "amount": 10000.0,
+    "notes": "",
+    "expense_type": "Self"
+  },
+  {
+    "date": "2026-05-23",
+    "payment_mode": "HDFC Inf",
+    "category": "Bank Charges",
+    "details": "Amazon GC - charges",
+    "amount": 413.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-23",
+    "payment_mode": "Kotak",
+    "category": "Electricity",
+    "details": "Electricity",
+    "amount": 1500.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-23",
+    "payment_mode": "HDFC Inf",
+    "category": "Personal - Travel",
+    "details": "Hotel Rameshwaram",
+    "amount": 12956.0,
+    "notes": "",
+    "expense_type": "Personal"
+  },
+  {
+    "date": "2026-05-23",
+    "payment_mode": "HDFC Neu",
+    "category": "Grocery",
+    "details": "Big Basket",
+    "amount": 157.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-23",
+    "payment_mode": "Neu Wallet",
+    "category": "Grocery",
+    "details": "Big Basket",
+    "amount": 77.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-23",
+    "payment_mode": "BigBasket Wallet",
+    "category": "Grocery",
+    "details": "Big Basket",
+    "amount": 20.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-23",
+    "payment_mode": "Amazon Wallet",
+    "category": "Self",
+    "details": "Amazon Wallet top-up",
+    "amount": -10000.0,
+    "notes": "",
+    "expense_type": "Self"
+  },
+  {
+    "date": "2026-05-23",
+    "payment_mode": "Zepto Wallet",
+    "category": "Grocery",
+    "details": "Fruits",
+    "amount": 301.0,
+    "notes": "",
+    "expense_type": "Home"
+  },
+  {
+    "date": "2026-05-24",
+    "payment_mode": "HDFC Neu",
+    "category": "Loan Kitchen",
+    "details": "Big Basket",
+    "amount": 263.0,
+    "notes": "",
+    "expense_type": "Loan Investment"
+  },
+  {
+    "date": "2026-05-24",
+    "payment_mode": "Zepto Wallet",
+    "category": "Loan Kitchen",
+    "details": "Zepto - Extension cord",
+    "amount": 299.0,
+    "notes": "",
+    "expense_type": "Loan Investment"
+  },
+  {
+    "date": "2026-05-24",
+    "payment_mode": "Zepto Wallet",
+    "category": "Loan Kitchen",
+    "details": "Zepto - Kurkure, snacks, spices",
+    "amount": 183.0,
+    "notes": "",
+    "expense_type": "Loan Investment"
+  },
+  {
+    "date": "2026-05-24",
+    "payment_mode": "Zepto Wallet",
+    "category": "Loan Kitchen",
+    "details": "Zepto - Amul ice cream",
+    "amount": 421.0,
+    "notes": "",
+    "expense_type": "Loan Investment"
+  },
+  {
+    "date": "2026-05-24",
+    "payment_mode": "Zepto Wallet",
+    "category": "Loan Kitchen",
+    "details": "Zepto - Chips, Dairy Milk",
+    "amount": 156.0,
+    "notes": "",
+    "expense_type": "Loan Investment"
+  },
+  {
+    "date": "2026-05-24",
+    "payment_mode": "HDFC Neu",
+    "category": "Loan Kitchen",
+    "details": "Uber",
+    "amount": 55.0,
+    "notes": "",
+    "expense_type": "Loan Investment"
+  }
+]
